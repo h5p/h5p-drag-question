@@ -1,7 +1,7 @@
 name: CI
 
 concurrency:
-  group: ct-e2e-${{ github.repository }}-${{ github.ref }}
+  group: ci-${{ github.repository }}-${{ github.ref }}
   cancel-in-progress: true
 
 on:
@@ -24,3 +24,5 @@ jobs:
       run-tests: false
       run-e2e: true
     secrets: inherit
+
+
